@@ -1,0 +1,4 @@
+# Protect database configuration
+<Files "config.php">
+    Require all denied
+</Files>
