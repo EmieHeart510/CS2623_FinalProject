@@ -73,7 +73,7 @@ Users can register an account or log in to access the dashboard and manage their
 
 ### Project Structure
 
-
+```text
 CS2623_FinalProject/
 │
 ├── index.php
@@ -106,7 +106,7 @@ CS2623_FinalProject/
 │
 └── JS/
     └── modal.js
-
+```
 
 ### Security and Validation
 
